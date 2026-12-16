@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Kubernetes secrets
+overlays/4.0-data/secret.yaml
+regcred.yaml
+
+# Private keys
+*.key
+*.pem
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
